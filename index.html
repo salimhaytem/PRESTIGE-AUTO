@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prestige Auto - Location de Voitures de Luxe</title>
+    <meta name="description" content="Louez les voitures de luxe les plus prestigieuses. Ferrari, Lamborghini, Rolls-Royce, Bentley. Service VIP exclusif.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-crown"></i>
+                    <span>PRESTIGE AUTO</span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link active">Accueil</a></li>
+                    <li><a href="#collection" class="nav-link">Collection</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#testimonials" class="nav-link">Témoignages</a></li>
+                    <li><a href="#reservation" class="nav-link">Réservation</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="nav-toggle" id="navToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="hero-subtitle">Découvrez l'Excellence</span>
+                <span class="hero-main">Location de Voitures</span>
+                <span class="hero-accent">de Prestige</span>
+            </h1>
+            <p class="hero-description">
+                Vivez l'expérience ultime du luxe automobile avec notre collection exclusive
+                de véhicules d'exception
+            </p>
+            <div class="hero-buttons">
+                <a href="#collection" class="btn btn-primary">
+                    <span>Découvrir la Collection</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#reservation" class="btn btn-secondary">
+                    <span>Réserver Maintenant</span>
+                    <i class="fas fa-calendar-check"></i>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Véhicules de Luxe</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">10K+</div>
+                    <div class="stat-label">Clients Satisfaits</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">Service Premium</div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Défiler</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Collection Section -->
+    <section class="collection" id="collection">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Notre Flotte Exclusive</span>
+                <h2 class="section-title">Collection de Prestige</h2>
+                <p class="section-description">
+                    Découvrez notre sélection de véhicules d'exception, symboles de puissance et d'élégance
+                </p>
+            </div>
+
+            <div class="collection-grid">
+                <!-- Ferrari -->
+                <div class="car-card" data-category="supercar">
+                    <div class="car-image">
+                        <img src="https://sspark.genspark.ai/cfimages?u1=OnPmRNhUNGm4v3iY2kH6k%2B7iVWQoeT6fmpi2l%2F%2Bz4jG906EPDzA2LrrtFjnn%2F8l1JgPrJonhvR7R%2FJoGoQ4bQikil5JFzfX7Q4RgSpywq5x4BCqz23B5XOc%3D&u2=kYnj4VDuQ4OsiG%2BX&width=2560" alt="Ferrari Roma" loading="lazy">
+                        <div class="car-badge">Nouveauté</div>
+                        <div class="car-overlay">
+                            <a href="#reservation" class="btn btn-white btn-small">
+                                <span>Réserver</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="car-info">
+                        <div class="car-header">
+                            <h3 class="car-name">Ferrari Roma</h3>
+                            <div class="car-price">
+                                <span class="price-amount">2,500€</span>
+                                <span class="price-period">/jour</span>
+                            </div>
+                        </div>
+                        <p class="car-description">Élégance italienne et performances extraordinaires</p>
+                        <div class="car-specs">
+                            <div class="spec">
+                                <i class="fas fa-tachometer-alt"></i>
+                                <span>0-100 km/h : 3.4s</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-gauge-high"></i>
+                                <span>620 ch</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-bolt"></i>
+                                <span>320 km/h</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lamborghini -->
+                <div class="car-card" data-category="supercar">
+                    <div class="car-image">
+                        <img src="https://sspark.genspark.ai/cfimages?u1=mDn%2FSTFC0cnhqGUd01hWF1E%2BZCQcou0zkXtDrOhhhnzuyHCnUEGV1B2TwpGFGFYFcPi9xxzeN4Tfsnfvo0J3j0YxpA5a7HUbTHXVdfWXGZgivsePok21tp1Gh9ibLzhY3H0k74fQiDDGHNtqsTil%2BjP0xF7ryMe3yXQOmykCsTkPt%2FyBZ7urMvKXZg%3D%3D&u2=iN22jqH197xhOekW&width=2560" alt="Lamborghini Aventador" loading="lazy">
+                        <div class="car-badge popular">Populaire</div>
+                        <div class="car-overlay">
+                            <a href="#reservation" class="btn btn-white btn-small">
+                                <span>Réserver</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="car-info">
+                        <div class="car-header">
+                            <h3 class="car-name">Lamborghini Aventador</h3>
+                            <div class="car-price">
+                                <span class="price-amount">3,000€</span>
+                                <span class="price-period">/jour</span>
+                            </div>
+                        </div>
+                        <p class="car-description">Le summum de la performance italienne</p>
+                        <div class="car-specs">
+                            <div class="spec">
+                                <i class="fas fa-tachometer-alt"></i>
+                                <span>0-100 km/h : 2.9s</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-gauge-high"></i>
+                                <span>770 ch</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-bolt"></i>
+                                <span>355 km/h</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Rolls-Royce -->
+                <div class="car-card" data-category="luxury">
+                    <div class="car-image">
+                        <img src="https://sspark.genspark.ai/cfimages?u1=xl5pR%2FXXhEhqzG38am6IXNLrsFyoelIbX%2F6VtD7i%2B8Amc7GW0hdjmjpMhOqg5tCqs8z7JzTUQ6Kv4twIFGnuFV3u42lFNjYumNnXUstGGiHKXvssGsFc2OnzqxdbWQ6XZ3F25UUch33Ag22im%2Fl%2FkSLBxdoL4HLj&u2=C5OOks9dOfX5aP8l&width=2560" alt="Rolls-Royce Phantom" loading="lazy">
+                        <div class="car-badge exclusive">Exclusif</div>
+                        <div class="car-overlay">
+                            <a href="#reservation" class="btn btn-white btn-small">
+                                <span>Réserver</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="car-info">
+                        <div class="car-header">
+                            <h3 class="car-name">Rolls-Royce Phantom</h3>
+                            <div class="car-price">
+                                <span class="price-amount">4,500€</span>
+                                <span class="price-period">/jour</span>
+                            </div>
+                        </div>
+                        <p class="car-description">L'incarnation du luxe et du raffinement</p>
+                        <div class="car-specs">
+                            <div class="spec">
+                                <i class="fas fa-tachometer-alt"></i>
+                                <span>0-100 km/h : 5.4s</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-gauge-high"></i>
+                                <span>563 ch</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-gem"></i>
+                                <span>Prestige Absolu</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bentley -->
+                <div class="car-card" data-category="luxury">
+                    <div class="car-image">
+                        <img src="https://sspark.genspark.ai/cfimages?u1=96EnCARtJppinbaJhK1N8IiD7YtPdX1hdAo1qqxjimxJxYDRAuIw0lLQpneZKd9uP1oN9mb1R7CPPY3yoCmpOmgpG3KVLB2Qyo0YuSq%2FSIj0HRFHJAc5cAwXsA7JFyBrNiiBA3GuGFSmEwAhT5a0DrztQeGR7gOkWCgs1cFqeYuc4cYghc2s2NBBUYTtWoSnqQ%3D%3D&u2=P%2FBnEDTOkU03bxr2&width=2560" alt="Bentley Continental GT" loading="lazy">
+                        <div class="car-badge">Premium</div>
+                        <div class="car-overlay">
+                            <a href="#reservation" class="btn btn-white btn-small">
+                                <span>Réserver</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="car-info">
+                        <div class="car-header">
+                            <h3 class="car-name">Bentley Continental GT</h3>
+                            <div class="car-price">
+                                <span class="price-amount">2,200€</span>
+                                <span class="price-period">/jour</span>
+                            </div>
+                        </div>
+                        <p class="car-description">Grand tourisme britannique d'exception</p>
+                        <div class="car-specs">
+                            <div class="spec">
+                                <i class="fas fa-tachometer-alt"></i>
+                                <span>0-100 km/h : 3.7s</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-gauge-high"></i>
+                                <span>635 ch</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-bolt"></i>
+                                <span>333 km/h</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- More Cars -->
+                <div class="car-card" data-category="supercar">
+                    <div class="car-image">
+                        <img src="https://sspark.genspark.ai/cfimages?u1=KeruCUTrAgrcj%2FGR5%2BFcxWFYXwhSJnLXLmj7bD2Azolf6sCjRiyP36tjEw%2BeSdJ8n9wm%2BsVZEMctIHktRlY0g1%2Fipkzl%2FHFZWBQgisprJcQGYC%2FDrKgXMGECSfHgCcUhOTIH7uaqiBbFZN%2BWY83v2h%2BeDpVHocWwlfYehnLInQOWeA%3D%3D&u2=EMgPkwfT1eT5gZPp&width=2560" alt="Lamborghini Aventador S Roadster" loading="lazy">
+                        <div class="car-badge">Cabriolet</div>
+                        <div class="car-overlay">
+                            <a href="#reservation" class="btn btn-white btn-small">
+                                <span>Réserver</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="car-info">
+                        <div class="car-header">
+                            <h3 class="car-name">Lamborghini Aventador S Roadster</h3>
+                            <div class="car-price">
+                                <span class="price-amount">3,500€</span>
+                                <span class="price-period">/jour</span>
+                            </div>
+                        </div>
+                        <p class="car-description">Performance à ciel ouvert</p>
+                        <div class="car-specs">
+                            <div class="spec">
+                                <i class="fas fa-tachometer-alt"></i>
+                                <span>0-100 km/h : 3.0s</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-gauge-high"></i>
+                                <span>740 ch</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-bolt"></i>
+                                <span>350 km/h</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card" data-category="luxury">
+                    <div class="car-image">
+                        <img src="https://sspark.genspark.ai/cfimages?u1=FSDMLVJwEfnWuXUZAJE%2Ftn%2BPxH%2FulZx41Xv1P%2FTA0IOxbAmZ3vUGqtpNid6JS3J2jMRZAWk0I2LBjB%2F5B95xX4Z7cLZlBAdugME5oPvanTTcpFnP%2BSNWnvxC3tAlpAuKXLs8ZpcMKO%2FgV3mvsKaRUFaYo%2FQE6QCQn1AmDzbHavJRMkdp1R0wpBhIyEUx1skKTYIfGa8JHXKn%2Fe94skwzGs0coMtqnjH4136kVl1caV2g%2B3Un%2BPk2UEJsA%2Ft3dPL6KxgApy8b57NcOI2oduX3oQQtENlb6OIC1a45BVbEUnYAOI%2B2caV44wQi9G8%2F&u2=%2BhI8%2BOj8ub3me6Sj&width=2560" alt="Bentley Continental GT Hybrid" loading="lazy">
+                        <div class="car-badge">Hybrid</div>
+                        <div class="car-overlay">
+                            <a href="#reservation" class="btn btn-white btn-small">
+                                <span>Réserver</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="car-info">
+                        <div class="car-header">
+                            <h3 class="car-name">Bentley Continental GT Hybrid</h3>
+                            <div class="car-price">
+                                <span class="price-amount">2,400€</span>
+                                <span class="price-period">/jour</span>
+                            </div>
+                        </div>
+                        <p class="car-description">Le luxe rencontre l'innovation</p>
+                        <div class="car-specs">
+                            <div class="spec">
+                                <i class="fas fa-tachometer-alt"></i>
+                                <span>0-100 km/h : 3.6s</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-gauge-high"></i>
+                                <span>659 ch</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-leaf"></i>
+                                <span>Hybride</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Services Premium</span>
+                <h2 class="section-title">Une Expérience Sans Égal</h2>
+                <p class="section-description">
+                    Profitez de services exclusifs conçus pour une expérience inoubliable
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-concierge-bell"></i>
+                    </div>
+                    <h3 class="service-title">Conciergerie 24/7</h3>
+                    <p class="service-description">
+                        Notre équipe de conciergerie est disponible 24h/24 et 7j/7 pour répondre 
+                        à toutes vos demandes et garantir une expérience sans faille.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Service client premium</li>
+                        <li><i class="fas fa-check"></i> Assistance multilingue</li>
+                        <li><i class="fas fa-check"></i> Disponibilité permanente</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3 class="service-title">Livraison VIP</h3>
+                    <p class="service-description">
+                        Nous livrons votre véhicule où que vous soyez : aéroport, hôtel, 
+                        résidence. Un service de chauffeur privé est également disponible.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Livraison gratuite</li>
+                        <li><i class="fas fa-check"></i> Chauffeur disponible</li>
+                        <li><i class="fas fa-check"></i> Partout en Europe</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="service-title">Assurance Premium</h3>
+                    <p class="service-description">
+                        Profitez d'une couverture d'assurance complète incluant tous les risques, 
+                        pour une tranquillité d'esprit absolue.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Couverture tous risques</li>
+                        <li><i class="fas fa-check"></i> Sans franchise</li>
+                        <li><i class="fas fa-check"></i> Assistance internationale</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-route"></i>
+                    </div>
+                    <h3 class="service-title">Itinéraires Exclusifs</h3>
+                    <p class="service-description">
+                        Découvrez les plus belles routes d'Europe avec nos itinéraires sur mesure, 
+                        incluant réservations d'hôtels et restaurants étoilés.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Parcours personnalisés</li>
+                        <li><i class="fas fa-check"></i> Expériences uniques</li>
+                        <li><i class="fas fa-check"></i> Réservations VIP</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3 class="service-title">Maintenance Parfaite</h3>
+                    <p class="service-description">
+                        Tous nos véhicules sont entretenus par des techniciens certifiés et 
+                        inspectés avant chaque location pour garantir une performance optimale.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Entretien régulier</li>
+                        <li><i class="fas fa-check"></i> Véhicules impeccables</li>
+                        <li><i class="fas fa-check"></i> Garantie constructeur</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3 class="service-title">Événements Spéciaux</h3>
+                    <p class="service-description">
+                        Location pour mariages, événements d'entreprise, tournages photo/vidéo. 
+                        Nous organisons votre événement avec style et élégance.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Événements sur mesure</li>
+                        <li><i class="fas fa-check"></i> Forfaits spéciaux</li>
+                        <li><i class="fas fa-check"></i> Service personnalisé</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Témoignages Clients</span>
+                <h2 class="section-title">Ils Nous Font Confiance</h2>
+                <p class="section-description">
+                    Découvrez les expériences exceptionnelles de nos clients VIP
+                </p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <span>JM</span>
+                        </div>
+                        <div class="testimonial-info">
+                            <h4 class="testimonial-name">Jean-Marc Dubois</h4>
+                            <p class="testimonial-role">CEO, Luxury Groupe</p>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">
+                        "Une expérience absolument exceptionnelle. La Lamborghini Aventador était en état parfait 
+                        et le service client est irréprochable. Le conciergerie 24/7 a répondu à toutes mes attentes. 
+                        Je recommande vivement Prestige Auto pour tout événement important."
+                    </p>
+                    <div class="testimonial-car">
+                        <i class="fas fa-car"></i>
+                        <span>Lamborghini Aventador</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <span>SL</span>
+                        </div>
+                        <div class="testimonial-info">
+                            <h4 class="testimonial-name">Sophie Laurent</h4>
+                            <p class="testimonial-role">Influenceuse Lifestyle</p>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">
+                        "Pour mon mariage, j'ai loué la Rolls-Royce Phantom. Un rêve devenu réalité ! 
+                        Le véhicule était magnifique et le chauffeur très professionnel. Prestige Auto a 
+                        rendu cette journée encore plus magique. Merci infiniment !"
+                    </p>
+                    <div class="testimonial-car">
+                        <i class="fas fa-car"></i>
+                        <span>Rolls-Royce Phantom</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <span>AM</span>
+                        </div>
+                        <div class="testimonial-info">
+                            <h4 class="testimonial-name">Alexandre Martin</h4>
+                            <p class="testimonial-role">Entrepreneur</p>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">
+                        "J'ai loué une Ferrari Roma pour un week-end sur la Côte d'Azur. Les sensations au 
+                        volant sont indescriptibles ! Le service de livraison à l'hôtel et les recommandations 
+                        d'itinéraires étaient parfaits. Une expérience à renouveler absolument."
+                    </p>
+                    <div class="testimonial-car">
+                        <i class="fas fa-car"></i>
+                        <span>Ferrari Roma</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <span>CB</span>
+                        </div>
+                        <div class="testimonial-info">
+                            <h4 class="testimonial-name">Caroline Bernard</h4>
+                            <p class="testimonial-role">Directrice Marketing</p>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">
+                        "Pour notre événement d'entreprise, nous avons loué plusieurs véhicules de prestige. 
+                        L'équipe de Prestige Auto a été d'un professionnalisme remarquable. Tout était 
+                        parfaitement organisé et nos invités ont été impressionnés."
+                    </p>
+                    <div class="testimonial-car">
+                        <i class="fas fa-car"></i>
+                        <span>Bentley Continental GT</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <span>TD</span>
+                        </div>
+                        <div class="testimonial-info">
+                            <h4 class="testimonial-name">Thomas Dubois</h4>
+                            <p class="testimonial-role">Photographe Pro</p>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">
+                        "En tant que photographe, j'ai loué plusieurs véhicules pour mes shootings. 
+                        Les voitures sont dans un état impeccable et le service est ultra flexible. 
+                        Prestige Auto comprend les besoins des professionnels. Parfait !"
+                    </p>
+                    <div class="testimonial-car">
+                        <i class="fas fa-car"></i>
+                        <span>Lamborghini Aventador S</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <span>ML</span>
+                        </div>
+                        <div class="testimonial-info">
+                            <h4 class="testimonial-name">Marie Leroy</h4>
+                            <p class="testimonial-role">Avocate</p>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">
+                        "Le luxe et l'élégance incarnés. J'ai choisi la Bentley pour une semaine de vacances 
+                        en Suisse. Le confort est incomparable et le service de conciergerie a facilité tous 
+                        mes déplacements. Une expérience 5 étoiles du début à la fin."
+                    </p>
+                    <div class="testimonial-car">
+                        <i class="fas fa-car"></i>
+                        <span>Bentley Continental GT Hybrid</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section class="reservation" id="reservation">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Réservation</span>
+                <h2 class="section-title">Réservez Votre Véhicule</h2>
+                <p class="section-description">
+                    Complétez le formulaire ci-dessous et notre équipe vous contactera dans les plus brefs délais
+                </p>
+            </div>
+
+            <div class="reservation-wrapper">
+                <form class="reservation-form" id="reservationForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">
+                                <i class="fas fa-user"></i>
+                                Prénom *
+                            </label>
+                            <input type="text" id="firstName" name="firstName" required placeholder="Votre prénom">
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">
+                                <i class="fas fa-user"></i>
+                                Nom *
+                            </label>
+                            <input type="text" id="lastName" name="lastName" required placeholder="Votre nom">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">
+                                <i class="fas fa-envelope"></i>
+                                Email *
+                            </label>
+                            <input type="email" id="email" name="email" required placeholder="votre@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">
+                                <i class="fas fa-phone"></i>
+                                Téléphone *
+                            </label>
+                            <input type="tel" id="phone" name="phone" required placeholder="+33 6 12 34 56 78">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="vehicle">
+                            <i class="fas fa-car"></i>
+                            Véhicule Souhaité *
+                        </label>
+                        <select id="vehicle" name="vehicle" required>
+                            <option value="">Sélectionnez un véhicule</option>
+                            <option value="ferrari-roma">Ferrari Roma - 2,500€/jour</option>
+                            <option value="lamborghini-aventador">Lamborghini Aventador - 3,000€/jour</option>
+                            <option value="rolls-royce-phantom">Rolls-Royce Phantom - 4,500€/jour</option>
+                            <option value="bentley-continental">Bentley Continental GT - 2,200€/jour</option>
+                            <option value="lamborghini-roadster">Lamborghini Aventador S Roadster - 3,500€/jour</option>
+                            <option value="bentley-hybrid">Bentley Continental GT Hybrid - 2,400€/jour</option>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="startDate">
+                                <i class="fas fa-calendar-alt"></i>
+                                Date de Début *
+                            </label>
+                            <input type="date" id="startDate" name="startDate" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="endDate">
+                                <i class="fas fa-calendar-alt"></i>
+                                Date de Fin *
+                            </label>
+                            <input type="date" id="endDate" name="endDate" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Lieu de Livraison *
+                        </label>
+                        <input type="text" id="location" name="location" required placeholder="Adresse, Aéroport, Hôtel...">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">
+                            <i class="fas fa-comment"></i>
+                            Message Additionnel
+                        </label>
+                        <textarea id="message" name="message" rows="4" placeholder="Demandes spéciales, services additionnels..."></textarea>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="chauffeur" name="chauffeur">
+                            <span class="checkbox-custom"></span>
+                            <span class="checkbox-text">
+                                <i class="fas fa-user-tie"></i>
+                                Je souhaite un service de chauffeur privé
+                            </span>
+                        </label>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="terms" name="terms" required>
+                            <span class="checkbox-custom"></span>
+                            <span class="checkbox-text">
+                                J'accepte les conditions générales et la politique de confidentialité *
+                            </span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-large">
+                        <span>Envoyer ma Demande</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+
+                <div class="reservation-info">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Réservation Sécurisée</h3>
+                        <p>Vos données sont protégées et traitées en toute confidentialité</p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3>Réponse Rapide</h3>
+                        <p>Notre équipe vous contacte sous 2 heures maximum</p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-undo"></i>
+                        </div>
+                        <h3>Annulation Flexible</h3>
+                        <p>Annulation gratuite jusqu'à 48h avant la location</p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h3>Support 24/7</h3>
+                        <p>Une équipe dédiée disponible à tout moment</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Contactez-Nous</span>
+                <h2 class="section-title">Nous Sommes à Votre Écoute</h2>
+                <p class="section-description">
+                    Notre équipe est disponible pour répondre à toutes vos questions
+                </p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <h3>Téléphone</h3>
+                        <p>+33 1 23 45 67 89</p>
+                        <p>Disponible 24/7</p>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <p>contact@prestigeauto.fr</p>
+                        <p>Réponse sous 2h</p>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>Adresse</h3>
+                        <p>123 Avenue des Champs-Élysées</p>
+                        <p>75008 Paris, France</p>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3>Horaires Showroom</h3>
+                        <p>Lun - Ven: 9h - 19h</p>
+                        <p>Sam: 10h - 18h</p>
+                    </div>
+
+                    <div class="contact-social">
+                        <h3>Suivez-Nous</h3>
+                        <div class="social-links">
+                            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="contactName">Nom Complet</label>
+                            <input type="text" id="contactName" name="contactName" required placeholder="Votre nom">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactEmail">Email</label>
+                            <input type="email" id="contactEmail" name="contactEmail" required placeholder="votre@email.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactSubject">Sujet</label>
+                            <select id="contactSubject" name="contactSubject" required>
+                                <option value="">Sélectionnez un sujet</option>
+                                <option value="information">Demande d'information</option>
+                                <option value="reservation">Question sur une réservation</option>
+                                <option value="partenariat">Partenariat</option>
+                                <option value="autre">Autre</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactMessage">Message</label>
+                            <textarea id="contactMessage" name="contactMessage" rows="6" required placeholder="Votre message..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-large">
+                            <span>Envoyer le Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-crown"></i>
+                        <span>PRESTIGE AUTO</span>
+                    </div>
+                    <p class="footer-description">
+                        L'excellence en location de véhicules de prestige. Depuis 2010, 
+                        nous offrons à nos clients une expérience automobile d'exception.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Accueil</a></li>
+                        <li><a href="#collection">Collection</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#testimonials">Témoignages</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#reservation">Réservation</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#">Conditions Générales</a></li>
+                        <li><a href="#">Politique de Confidentialité</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+33 1 23 45 67 89</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>contact@prestigeauto.fr</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Av. Champs-Élysées, Paris</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Prestige Auto. Tous droits réservés.</p>
+                <p>Conçu avec <i class="fas fa-heart"></i> pour les passionnés d'automobile</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop" aria-label="Retour en haut">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
